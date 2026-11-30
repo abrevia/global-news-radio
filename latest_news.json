@@ -2,6 +2,38 @@
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
+        "title": "Study of 27 Million Segments Puts Context-Sensitive Translation Close to Human Translators",
+        "link": "https://slator.com/study-of-27-million-segments-puts-context-sensitive-translation-close-to-human-translators/",
+        "thumbnail": "",
+        "published": "Mon, 30 Nov 2026 14:00:00 +0000"
+    },
+    {
+        "source": "Hugging Face Speech & AI",
+        "category": "SPEECH & NLP",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "thumbnail": "",
+        "published": "Mon, 30 Nov 2026 15:10:01 GMT"
+    },
+    {
+        "source": "MIT Technology Review AI",
+        "category": "AI MODELS",
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+        "thumbnail": "",
+        "published": "Mon, 30 Nov 2026 13:00:00 +0000"
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "LOCALIZATION TECH",
+        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "thumbnail": "",
+        "published": "Mon, 30 Nov 2026 15:05:53 +0000"
+    },
+    {
+        "source": "Slator Intelligence",
+        "category": "TRANSLATION & AI",
         "title": "Hyperlocalise CEO on Building an AI-Native Localization Startup",
         "link": "https://slator.com/hyperlocalise-building-ai-localization-startup/",
         "thumbnail": "",
@@ -10,34 +42,26 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "link": "https://huggingface.co/blog/video-trainium3",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "link": "https://huggingface.co/blog/nvidia/autofa",
         "thumbnail": "",
-        "published": "Fri, 27 Nov 2026 00:00:00 GMT"
+        "published": "Mon, 30 Nov 2026 13:56:10 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "AI is straining America\u2019s open records systems",
-        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+        "title": "AI learns from us. How can we learn from AI?",
+        "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
         "thumbnail": "",
-        "published": "Wed, 25 Nov 2026 10:00:00 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-        "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Wed, 25 Nov 2026 11:00:00 +0000"
+        "published": "Mon, 30 Nov 2026 10:00:00 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-        "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "title": "This startup uses AI to predict building and bridge collapses from space",
+        "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
         "thumbnail": "",
-        "published": "Sun, 29 Nov 2026 21:54:57 +0000"
+        "published": "Mon, 30 Nov 2026 14:23:06 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,34 +74,26 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "title": "Edge AI in wonderland",
+        "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
         "thumbnail": "",
-        "published": "Thu, 26 Nov 2026 11:37:17 GMT"
+        "published": "Mon, 30 Nov 2026 11:16:32 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
-        "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+        "title": "AI is straining America\u2019s open records systems",
+        "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
         "thumbnail": "",
-        "published": "Mon, 23 Nov 2026 17:36:08 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "The catch in IBM\u2019s offer to relocate its U.S.-based immigrant workers",
-        "link": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/IBM-Green-card-3-scaled.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Mon, 23 Nov 2026 11:00:00 +0000"
+        "published": "Wed, 25 Nov 2026 10:00:00 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
-        "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
         "thumbnail": "",
-        "published": "Sun, 29 Nov 2026 21:29:31 +0000"
+        "published": "Mon, 30 Nov 2026 14:11:43 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,73 +106,25 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "link": "https://huggingface.co/blog/video-trainium3",
         "thumbnail": "",
-        "published": "Thu, 26 Nov 2026 05:05:36 GMT"
+        "published": "Fri, 27 Nov 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "The most misunderstood graph in AI just got a major update",
-        "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+        "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
+        "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
         "thumbnail": "",
-        "published": "Fri, 20 Nov 2026 18:15:15 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "AI isn\u2019t replacing your job. It\u2019s turning it into low-paid gig work",
-        "link": "https://restofworld.org/2026/ai-jobs-skills-gig-work/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2279457745.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Thu, 19 Nov 2026 11:00:00 +0000"
+        "published": "Mon, 23 Nov 2026 17:36:08 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
         "thumbnail": "",
-        "published": "Sun, 29 Nov 2026 15:36:00 +0000"
-    },
-    {
-        "source": "Slator Intelligence",
-        "category": "TRANSLATION & AI",
-        "title": "Tencent Targets Game Localization With New Models",
-        "link": "https://slator.com/tencent-game-localization-models/",
-        "thumbnail": "",
-        "published": "Fri, 27 Nov 2026 08:20:38 +0000"
-    },
-    {
-        "source": "Hugging Face Speech & AI",
-        "category": "SPEECH & NLP",
-        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "link": "https://huggingface.co/blog/training-swarms",
-        "thumbnail": "",
-        "published": "Thu, 26 Nov 2026 00:00:00 GMT"
-    },
-    {
-        "source": "MIT Technology Review AI",
-        "category": "AI MODELS",
-        "title": "The AI Hype Index: AI is everywhere",
-        "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-        "thumbnail": "",
-        "published": "Wed, 18 Nov 2026 14:42:44 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "The small African lab sounding the alarm on AI bioweapons",
-        "link": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/20261105_Mino-AI-Lab-29-scaled.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Mon, 16 Nov 2026 11:00:23 +0000"
-    },
-    {
-        "source": "TechCrunch AI",
-        "category": "LOCALIZATION TECH",
-        "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "thumbnail": "",
-        "published": "Sat, 28 Nov 2026 20:45:00 +0000"
+        "published": "Mon, 30 Nov 2026 13:47:50 +0000"
     }
 ]
