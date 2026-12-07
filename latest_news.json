@@ -2,10 +2,50 @@
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "NeuralGarage Raises Series A to Bring Visual Dubbing to US",
-        "link": "https://slator.com/neuralgarage-visual-dubbing-funding/",
+        "title": "Lingo.dev Benchmark: Pricier LLMs Not Always Best Translators",
+        "link": "https://slator.com/lingo-dev-llm-translation-benchmark/",
         "thumbnail": "",
-        "published": "Fri, 04 Dec 2026 09:15:41 +0000"
+        "published": "Mon, 07 Dec 2026 12:50:36 +0000"
+    },
+    {
+        "source": "Hugging Face Speech & AI",
+        "category": "SPEECH & NLP",
+        "title": "Harness Adapters for All, Now!",
+        "link": "https://huggingface.co/blog/harness-adapters-for-all",
+        "thumbnail": "",
+        "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    {
+        "source": "MIT Technology Review AI",
+        "category": "AI MODELS",
+        "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "thumbnail": "",
+        "published": "Mon, 07 Dec 2026 11:21:08 +0000"
+    },
+    {
+        "source": "Rest of World Multilingual",
+        "category": "LANGUAGE ACCESS",
+        "title": "The Gulf is putting AI models to the test on local customs and language",
+        "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Mon, 07 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "LOCALIZATION TECH",
+        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+        "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "thumbnail": "",
+        "published": "Mon, 07 Dec 2026 15:47:33 +0000"
+    },
+    {
+        "source": "Slator Intelligence",
+        "category": "TRANSLATION & AI",
+        "title": "Enterprise Localization Pros on Tighter Timelines and Business Impact",
+        "link": "https://slator.com/mastercam-tiktok-localization-timelines-business-impact/",
+        "thumbnail": "",
+        "published": "Mon, 07 Dec 2026 11:55:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -34,18 +74,18 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
         "thumbnail": "",
-        "published": "Sun, 06 Dec 2026 21:42:49 +0000"
+        "published": "Mon, 07 Dec 2026 14:09:15 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Google Cuts Speech Translation Delay with New Model",
-        "link": "https://slator.com/google-gemini-4-live-translate/",
+        "title": "NeuralGarage Raises Series A to Bring Visual Dubbing to US",
+        "link": "https://slator.com/neuralgarage-visual-dubbing-funding/",
         "thumbnail": "",
-        "published": "Fri, 04 Dec 2026 09:00:00 +0000"
+        "published": "Fri, 04 Dec 2026 09:15:41 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -74,18 +114,18 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
-        "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "title": "Cohere updates its open-source transcription model, launches a nano version",
+        "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
         "thumbnail": "",
-        "published": "Sun, 06 Dec 2026 21:03:40 +0000"
+        "published": "Mon, 07 Dec 2026 14:00:00 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "AudioVisual Translators Europe Says AI Translations Should Not Qualify for Copyright",
-        "link": "https://slator.com/avte-opposes-ai-translation-copyright/",
+        "title": "Google Cuts Speech Translation Delay with New Model",
+        "link": "https://slator.com/google-gemini-4-live-translate/",
         "thumbnail": "",
-        "published": "Fri, 04 Dec 2026 08:45:14 +0000"
+        "published": "Fri, 04 Dec 2026 09:00:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -114,49 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
-        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+        "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
         "thumbnail": "",
-        "published": "Sun, 06 Dec 2026 20:29:22 +0000"
-    },
-    {
-        "source": "Slator Intelligence",
-        "category": "TRANSLATION & AI",
-        "title": "Arbitr Completes Rights Issue to Address \u2018Going Concern\u2019 Risk",
-        "link": "https://slator.com/arbitr-rights-issue/",
-        "thumbnail": "",
-        "published": "Fri, 04 Dec 2026 08:35:06 +0000"
-    },
-    {
-        "source": "Hugging Face Speech & AI",
-        "category": "SPEECH & NLP",
-        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-        "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-        "thumbnail": "",
-        "published": "Thu, 03 Dec 2026 05:01:31 GMT"
-    },
-    {
-        "source": "MIT Technology Review AI",
-        "category": "AI MODELS",
-        "title": "Securing the enterprise with AI detection and response",
-        "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "thumbnail": "",
-        "published": "Tue, 01 Dec 2026 13:00:00 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-        "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Wed, 25 Nov 2026 11:00:00 +0000"
-    },
-    {
-        "source": "TechCrunch AI",
-        "category": "LOCALIZATION TECH",
-        "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
-        "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-        "thumbnail": "",
-        "published": "Sun, 06 Dec 2026 16:32:36 +0000"
+        "published": "Mon, 07 Dec 2026 13:00:00 +0000"
     }
 ]
