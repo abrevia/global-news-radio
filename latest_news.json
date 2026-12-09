@@ -10,6 +10,46 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "link": "https://huggingface.co/blog/allenai/specter3",
+        "thumbnail": "",
+        "published": "Tue, 08 Dec 2026 20:06:21 GMT"
+    },
+    {
+        "source": "MIT Technology Review AI",
+        "category": "AI MODELS",
+        "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "thumbnail": "",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+        "source": "Rest of World Multilingual",
+        "category": "LANGUAGE ACCESS",
+        "title": "The Gulf is putting AI models to the test on local customs and language",
+        "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Mon, 07 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "LOCALIZATION TECH",
+        "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+        "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+        "thumbnail": "",
+        "published": "Tue, 08 Dec 2026 23:54:44 +0000"
+    },
+    {
+        "source": "Slator Intelligence",
+        "category": "TRANSLATION & AI",
+        "title": "Meta\u2019s Muse in Europe and the Challenge of Localizing AI Agents",
+        "link": "https://slator.com/meta-muse-ai-agent-eu/",
+        "thumbnail": "",
+        "published": "Tue, 08 Dec 2026 10:55:08 +0000"
+    },
+    {
+        "source": "Hugging Face Speech & AI",
+        "category": "SPEECH & NLP",
         "title": "Post-quantum SSH on the Hub",
         "link": "https://huggingface.co/blog/ssh-post-quantum",
         "thumbnail": "",
@@ -26,26 +66,26 @@
     {
         "source": "Rest of World Multilingual",
         "category": "LANGUAGE ACCESS",
-        "title": "The Gulf is putting AI models to the test on local customs and language",
-        "link": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Mon, 07 Dec 2026 11:00:00 +0000"
+        "title": "If Character.AI is sold, who protects the private chats of its global users?",
+        "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/iStock-899221772-ai-modified-0254ea59-5038-49fb-be78-152c8b8e73ed-2-scaled.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Fri, 04 Dec 2026 11:00:00 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Nothing\u2019s $199 notetaking earbuds is the company\u2019s first bet at AI productivity",
-        "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+        "published": "Tue, 08 Dec 2026 23:06:51 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Meta\u2019s Muse in Europe and the Challenge of Localizing AI Agents",
-        "link": "https://slator.com/meta-muse-ai-agent-eu/",
+        "title": "Patois Labs Founder on Building an Open-Source Localization Platform",
+        "link": "https://slator.com/patois-labs-open-source-tms/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 10:55:08 +0000"
+        "published": "Tue, 08 Dec 2026 10:30:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -66,26 +106,26 @@
     {
         "source": "Rest of World Multilingual",
         "category": "LANGUAGE ACCESS",
-        "title": "If Character.AI is sold, who protects the private chats of its global users?",
-        "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/iStock-899221772-ai-modified-0254ea59-5038-49fb-be78-152c8b8e73ed-2-scaled.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Fri, 04 Dec 2026 11:00:00 +0000"
+        "title": "The myth of the shutdown-proof satellite network",
+        "link": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/01/illo_starlink2.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Nori launches an AI agent to help families manage their everyday lives",
-        "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+        "published": "Tue, 08 Dec 2026 20:32:13 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Patois Labs Founder on Building an Open-Source Localization Platform",
-        "link": "https://slator.com/patois-labs-open-source-tms/",
+        "title": "Gradium Adds Audio Watermark as EU Deadline Hits",
+        "link": "https://slator.com/gradium-watermark-eu-deadline/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 10:30:00 +0000"
+        "published": "Tue, 08 Dec 2026 09:55:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -106,46 +146,6 @@
     {
         "source": "Rest of World Multilingual",
         "category": "LANGUAGE ACCESS",
-        "title": "The myth of the shutdown-proof satellite network",
-        "link": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/01/illo_starlink2.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
-    },
-    {
-        "source": "TechCrunch AI",
-        "category": "LOCALIZATION TECH",
-        "title": "Nvidia keeps finding out about chip diversion from journalists",
-        "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-        "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 15:47:40 +0000"
-    },
-    {
-        "source": "Slator Intelligence",
-        "category": "TRANSLATION & AI",
-        "title": "Gradium Adds Audio Watermark as EU Deadline Hits",
-        "link": "https://slator.com/gradium-watermark-eu-deadline/",
-        "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 09:55:00 +0000"
-    },
-    {
-        "source": "Hugging Face Speech & AI",
-        "category": "SPEECH & NLP",
-        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "link": "https://huggingface.co/blog/qwen4",
-        "thumbnail": "",
-        "published": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-        "source": "MIT Technology Review AI",
-        "category": "AI MODELS",
-        "title": "Building for two complementary modes of AI work",
-        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-        "thumbnail": "",
-        "published": "Thu, 03 Dec 2026 14:00:00 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
         "title": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
         "link": "https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
         "thumbnail": "https://fastly.restofworld.org/uploads/2026/11/sized_26102101_RestOfWorld_Mahjong_168.jpg?width=160&dpr=2&crop=1:1",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Roblox brings its AI game creation tool Build to the US",
-        "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+        "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 15:41:08 +0000"
+        "published": "Tue, 08 Dec 2026 20:08:46 +0000"
     }
 ]
