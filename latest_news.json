@@ -10,18 +10,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "The Open Data Behind Nemotron Models",
-        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "link": "https://huggingface.co/blog/training-swarms-part-2",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 19:15:09 GMT"
+        "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
-        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "title": "Why dim software factories are the way forward",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "thumbnail": "",
-        "published": "Wed, 09 Dec 2026 14:54:05 +0000"
+        "published": "Fri, 11 Dec 2026 18:23:07 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 07:41:20 +0000"
+        "published": "Sat, 12 Dec 2026 00:11:21 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,18 +50,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "link": "https://huggingface.co/blog/hf-s3ream",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 15:05:52 GMT"
+        "published": "Fri, 11 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "Fraud prevention as a catalyst for growth",
-        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
         "thumbnail": "",
-        "published": "Wed, 09 Dec 2026 14:22:13 +0000"
+        "published": "Wed, 09 Dec 2026 14:54:05 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -74,10 +74,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
-        "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 00:55:42 +0000"
+        "published": "Fri, 11 Dec 2026 20:57:05 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,18 +90,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "title": "The Open Data Behind Nemotron Models",
+        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 09:18:08 GMT"
+        "published": "Thu, 10 Dec 2026 19:15:09 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
-        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "title": "Fraud prevention as a catalyst for growth",
+        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
         "thumbnail": "",
-        "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+        "published": "Wed, 09 Dec 2026 14:22:13 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -114,10 +114,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
-        "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 21:20:03 +0000"
+        "published": "Fri, 11 Dec 2026 16:10:27 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -130,18 +130,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Phonon TTS now speaks 15 languages",
-        "link": "https://huggingface.co/blog/phonon-15-languages",
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+        "published": "Thu, 10 Dec 2026 15:05:52 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
-        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
         "thumbnail": "",
-        "published": "Mon, 07 Dec 2026 18:28:21 +0000"
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
-        "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 21:14:59 +0000"
+        "published": "Fri, 11 Dec 2026 16:05:06 +0000"
     }
 ]
