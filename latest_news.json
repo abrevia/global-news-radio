@@ -2,10 +2,50 @@
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Weglot CEO on Localizing for the AI Internet",
-        "link": "https://slator.com/weglot-localization-ai-internet/",
+        "title": "Cohere Releases Multilingual Transcription Models",
+        "link": "https://slator.com/cohere-multilingual-transcription/",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 09:10:00 +0000"
+        "published": "Mon, 14 Dec 2026 15:15:00 +0000"
+    },
+    {
+        "source": "Hugging Face Speech & AI",
+        "category": "SPEECH & NLP",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "thumbnail": "",
+        "published": "Mon, 14 Dec 2026 21:49:44 GMT"
+    },
+    {
+        "source": "MIT Technology Review AI",
+        "category": "AI MODELS",
+        "title": "The AI clone economy",
+        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "thumbnail": "",
+        "published": "Mon, 14 Dec 2026 18:07:49 +0000"
+    },
+    {
+        "source": "Rest of World Multilingual",
+        "category": "LANGUAGE ACCESS",
+        "title": "Apple\u2019s iPhone makers are fighting over talent in India",
+        "link": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/GettyImages-1164608245-scaled.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Mon, 14 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "LOCALIZATION TECH",
+        "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
+        "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "thumbnail": "",
+        "published": "Tue, 15 Dec 2026 00:46:47 +0000"
+    },
+    {
+        "source": "Slator Intelligence",
+        "category": "TRANSLATION & AI",
+        "title": "Google Launches New Transcription Models, Cuts Prices",
+        "link": "https://slator.com/google-gemini-transcribe-model-launch/",
+        "thumbnail": "",
+        "published": "Mon, 14 Dec 2026 09:25:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -34,18 +74,18 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
         "thumbnail": "",
-        "published": "Sun, 13 Dec 2026 21:51:05 +0000"
+        "published": "Mon, 14 Dec 2026 20:41:52 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "UK Actors\u2019 Union Lands New Deal With AI Guardrails",
-        "link": "https://slator.com/uk-actors-union-deal-ai-guardrails/",
+        "title": "Weglot CEO on Localizing for the AI Internet",
+        "link": "https://slator.com/weglot-localization-ai-internet/",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 08:25:48 +0000"
+        "published": "Fri, 11 Dec 2026 09:10:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -74,18 +114,18 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Claude users\u2019 biggest request is AI safety",
-        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
         "thumbnail": "",
-        "published": "Sun, 13 Dec 2026 19:33:17 +0000"
+        "published": "Mon, 14 Dec 2026 19:38:11 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Interpreters Unlimited Named Company of the Year for Western U.S. in 2026 Best in Biz Awards",
-        "link": "https://slator.com/interpreters-unlimited-best-in-biz-company-of-the-year/",
+        "title": "UK Actors\u2019 Union Lands New Deal With AI Guardrails",
+        "link": "https://slator.com/uk-actors-union-deal-ai-guardrails/",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 17:20:00 +0000"
+        "published": "Fri, 11 Dec 2026 08:25:48 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -114,49 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
-        "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
         "thumbnail": "",
-        "published": "Sun, 13 Dec 2026 16:00:00 +0000"
-    },
-    {
-        "source": "Slator Intelligence",
-        "category": "TRANSLATION & AI",
-        "title": "14 Suppliers Win Places on NHS Language Framework",
-        "link": "https://slator.com/suppliers-win-nhs-language-framework/",
-        "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 11:20:00 +0000"
-    },
-    {
-        "source": "Hugging Face Speech & AI",
-        "category": "SPEECH & NLP",
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 15:05:52 GMT"
-    },
-    {
-        "source": "MIT Technology Review AI",
-        "category": "AI MODELS",
-        "title": "Fraud prevention as a catalyst for growth",
-        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-        "thumbnail": "",
-        "published": "Wed, 09 Dec 2026 14:22:13 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
-        "title": "The myth of the shutdown-proof satellite network",
-        "link": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/01/illo_starlink2.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
-    },
-    {
-        "source": "TechCrunch AI",
-        "category": "LOCALIZATION TECH",
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-        "thumbnail": "",
-        "published": "Sun, 13 Dec 2026 15:00:00 +0000"
+        "published": "Mon, 14 Dec 2026 19:32:28 +0000"
     }
 ]
