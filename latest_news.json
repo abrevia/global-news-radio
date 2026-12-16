@@ -10,18 +10,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-        "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 21:49:44 GMT"
+        "published": "Tue, 15 Dec 2026 18:00:53 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "The AI clone economy",
-        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 18:07:49 +0000"
+        "published": "Tue, 15 Dec 2026 08:24:23 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-        "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 00:46:47 +0000"
+        "published": "Tue, 15 Dec 2026 23:48:41 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,18 +50,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "link": "https://huggingface.co/blog/training-swarms-part-2",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+        "published": "Tue, 15 Dec 2026 15:47:52 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "title": "We might be easier to clone than we think",
+        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 10:00:00 +0000"
+        "published": "Mon, 14 Dec 2026 18:07:49 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -74,10 +74,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 20:41:52 +0000"
+        "published": "Tue, 15 Dec 2026 23:35:00 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,18 +90,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "link": "https://huggingface.co/blog/hf-s3ream",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+        "published": "Tue, 15 Dec 2026 15:13:08 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "Why dim software factories are the way forward",
-        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
         "thumbnail": "",
-        "published": "Fri, 11 Dec 2026 18:23:07 +0000"
+        "published": "Mon, 14 Dec 2026 10:00:00 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -114,10 +114,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
-        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 19:38:11 +0000"
+        "published": "Tue, 15 Dec 2026 21:34:10 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -130,18 +130,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "The Open Data Behind Nemotron Models",
-        "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "link": "https://huggingface.co/blog/diffusersjs",
         "thumbnail": "",
-        "published": "Thu, 10 Dec 2026 19:15:09 GMT"
+        "published": "Tue, 15 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
-        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "title": "Why dim software factories are the way forward",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
         "thumbnail": "",
-        "published": "Wed, 09 Dec 2026 14:54:05 +0000"
+        "published": "Fri, 11 Dec 2026 18:23:07 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
         "thumbnail": "",
-        "published": "Mon, 14 Dec 2026 19:32:28 +0000"
+        "published": "Tue, 15 Dec 2026 20:49:47 +0000"
     }
 ]
