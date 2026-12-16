@@ -10,10 +10,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "title": "Hugging Face Memo Series",
+        "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+        "published": "Wed, 16 Dec 2026 12:20:44 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
         "thumbnail": "",
-        "published": "Wed, 16 Dec 2026 14:00:00 +0000"
+        "published": "Wed, 16 Dec 2026 22:01:11 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,10 +50,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "link": "https://huggingface.co/blog/tokenizers-v1-release",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+        "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -74,10 +74,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+        "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
         "thumbnail": "",
-        "published": "Wed, 16 Dec 2026 03:42:00 +0000"
+        "published": "Wed, 16 Dec 2026 20:48:54 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,10 +90,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+        "published": "Tue, 15 Dec 2026 18:00:53 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -114,10 +114,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 23:48:41 +0000"
+        "published": "Wed, 16 Dec 2026 20:40:00 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -130,10 +130,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-        "link": "https://huggingface.co/blog/diffusersjs",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+        "published": "Tue, 15 Dec 2026 15:47:52 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
-        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 23:35:00 +0000"
+        "published": "Wed, 16 Dec 2026 20:38:07 +0000"
     }
 ]
