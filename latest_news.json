@@ -10,10 +10,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 19:24:18 GMT"
+        "published": "Thu, 17 Dec 2026 22:51:03 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Small pipes could be a big business\u2014if Autofac can automate it",
-        "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 19:30:32 +0000"
+        "published": "Thu, 17 Dec 2026 22:16:36 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,10 +50,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 17:52:43 GMT"
+        "published": "Thu, 17 Dec 2026 19:24:18 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -74,10 +74,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 18:29:37 +0000"
+        "published": "Thu, 17 Dec 2026 20:58:38 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,10 +90,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+        "published": "Thu, 17 Dec 2026 17:52:43 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -114,10 +114,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Lovable now lets you vibe-code native iOS and Android apps",
-        "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 18:09:35 +0000"
+        "published": "Thu, 17 Dec 2026 20:52:29 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -130,8 +130,8 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "SmolSwarm: learning to collaborate through self-distillation",
-        "link": "https://huggingface.co/blog/smolswarm",
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
         "thumbnail": "",
         "published": "Thu, 17 Dec 2026 00:00:00 GMT"
     },
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Meta\u2019s Muse wants to be the voice of your app",
-        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+        "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+        "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 18:00:31 +0000"
+        "published": "Thu, 17 Dec 2026 19:55:41 +0000"
     }
 ]
