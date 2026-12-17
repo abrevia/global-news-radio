@@ -10,10 +10,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Hugging Face Memo Series",
-        "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "thumbnail": "",
-        "published": "Wed, 16 Dec 2026 12:20:44 GMT"
+        "published": "Thu, 17 Dec 2026 19:24:18 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
-        "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+        "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 15:21:16 +0000"
+        "published": "Thu, 17 Dec 2026 19:30:32 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -50,10 +50,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-        "link": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
         "thumbnail": "",
-        "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+        "published": "Thu, 17 Dec 2026 17:52:43 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -74,10 +74,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
-        "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+        "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 14:30:22 +0000"
+        "published": "Thu, 17 Dec 2026 18:29:37 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -90,10 +90,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+        "published": "Thu, 17 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -114,10 +114,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "How Higgsfield built a fast-growing business around AI video",
-        "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
+        "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 04:53:24 +0000"
+        "published": "Thu, 17 Dec 2026 18:09:35 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -130,10 +130,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "link": "https://huggingface.co/blog/smolswarm",
         "thumbnail": "",
-        "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+        "published": "Thu, 17 Dec 2026 00:00:00 GMT"
     },
     {
         "source": "MIT Technology Review AI",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "title": "Meta\u2019s Muse wants to be the voice of your app",
+        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 01:09:22 +0000"
+        "published": "Thu, 17 Dec 2026 18:00:31 +0000"
     }
 ]
