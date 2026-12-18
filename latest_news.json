@@ -10,10 +10,10 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 22:51:03 GMT"
+        "published": "Fri, 18 Dec 2026 05:00:13 GMT"
     },
     {
         "source": "MIT Technology Review AI",
