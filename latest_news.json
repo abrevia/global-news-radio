@@ -10,18 +10,18 @@
     {
         "source": "Hugging Face Speech & AI",
         "category": "SPEECH & NLP",
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         "thumbnail": "",
-        "published": "Fri, 18 Dec 2026 05:00:13 GMT"
+        "published": "Mon, 21 Dec 2026 18:12:39 GMT"
     },
     {
         "source": "MIT Technology Review AI",
         "category": "AI MODELS",
-        "title": "These 10 charts show what changed in AI in 2026",
-        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 09:40:09 +0000"
+        "published": "Mon, 21 Dec 2026 19:26:41 +0000"
     },
     {
         "source": "Rest of World Multilingual",
@@ -34,10 +34,10 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
-        "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
         "thumbnail": "",
-        "published": "Mon, 21 Dec 2026 14:52:36 +0000"
+        "published": "Mon, 21 Dec 2026 21:55:48 +0000"
     },
     {
         "source": "Slator Intelligence",
@@ -46,6 +46,46 @@
         "link": "https://slator.com/deutsche-telekom-live-call-translation/",
         "thumbnail": "",
         "published": "Fri, 18 Dec 2026 09:30:00 +0000"
+    },
+    {
+        "source": "Hugging Face Speech & AI",
+        "category": "SPEECH & NLP",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "thumbnail": "",
+        "published": "Mon, 21 Dec 2026 17:08:49 GMT"
+    },
+    {
+        "source": "MIT Technology Review AI",
+        "category": "AI MODELS",
+        "title": "These 10 charts show what changed in AI in 2026",
+        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "thumbnail": "",
+        "published": "Thu, 17 Dec 2026 09:40:09 +0000"
+    },
+    {
+        "source": "Rest of World Multilingual",
+        "category": "LANGUAGE ACCESS",
+        "title": "This is how smaller nations can check the AI superpowers",
+        "link": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_verification_sketch_final.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Thu, 17 Dec 2026 11:00:00 +0000"
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "LOCALIZATION TECH",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "thumbnail": "",
+        "published": "Mon, 21 Dec 2026 21:35:40 +0000"
+    },
+    {
+        "source": "Slator Intelligence",
+        "category": "TRANSLATION & AI",
+        "title": "Paris Startup Raises USD 6M to Customize Voice AI Models",
+        "link": "https://slator.com/paris-startup-blynt-voice-ai-funding/",
+        "thumbnail": "",
+        "published": "Thu, 17 Dec 2026 10:10:18 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -66,26 +106,26 @@
     {
         "source": "Rest of World Multilingual",
         "category": "LANGUAGE ACCESS",
-        "title": "This is how smaller nations can check the AI superpowers",
-        "link": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_verification_sketch_final.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Thu, 17 Dec 2026 11:00:00 +0000"
+        "title": "Apple\u2019s iPhone makers are fighting over talent in India",
+        "link": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/GettyImages-1164608245-scaled.jpg?width=160&dpr=2&crop=1:1",
+        "published": "Mon, 14 Dec 2026 11:00:00 +0000"
     },
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
-        "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
         "thumbnail": "",
-        "published": "Mon, 21 Dec 2026 14:34:10 +0000"
+        "published": "Mon, 21 Dec 2026 20:14:47 +0000"
     },
     {
         "source": "Slator Intelligence",
         "category": "TRANSLATION & AI",
-        "title": "Paris Startup Raises USD 6M to Customize Voice AI Models",
-        "link": "https://slator.com/paris-startup-blynt-voice-ai-funding/",
+        "title": "UK Drops Translators From Skilled Worker Shortage List",
+        "link": "https://slator.com/uk-translators-interpreters-shortage-list/",
         "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 10:10:18 +0000"
+        "published": "Thu, 17 Dec 2026 09:55:00 +0000"
     },
     {
         "source": "Hugging Face Speech & AI",
@@ -106,46 +146,6 @@
     {
         "source": "Rest of World Multilingual",
         "category": "LANGUAGE ACCESS",
-        "title": "Apple\u2019s iPhone makers are fighting over talent in India",
-        "link": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-        "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/GettyImages-1164608245-scaled.jpg?width=160&dpr=2&crop=1:1",
-        "published": "Mon, 14 Dec 2026 11:00:00 +0000"
-    },
-    {
-        "source": "TechCrunch AI",
-        "category": "LOCALIZATION TECH",
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "thumbnail": "",
-        "published": "Mon, 21 Dec 2026 01:00:00 +0000"
-    },
-    {
-        "source": "Slator Intelligence",
-        "category": "TRANSLATION & AI",
-        "title": "UK Drops Translators From Skilled Worker Shortage List",
-        "link": "https://slator.com/uk-translators-interpreters-shortage-list/",
-        "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 09:55:00 +0000"
-    },
-    {
-        "source": "Hugging Face Speech & AI",
-        "category": "SPEECH & NLP",
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "thumbnail": "",
-        "published": "Thu, 17 Dec 2026 17:52:43 GMT"
-    },
-    {
-        "source": "MIT Technology Review AI",
-        "category": "AI MODELS",
-        "title": "Making data security an advantage in the AI era",
-        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-        "thumbnail": "",
-        "published": "Wed, 16 Dec 2026 13:00:00 +0000"
-    },
-    {
-        "source": "Rest of World Multilingual",
-        "category": "LANGUAGE ACCESS",
         "title": "The case against a zero-sum AI race",
         "link": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
         "thumbnail": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_stifle_sketch.jpg?width=160&dpr=2&crop=1:1",
@@ -154,9 +154,9 @@
     {
         "source": "TechCrunch AI",
         "category": "LOCALIZATION TECH",
-        "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
-        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
         "thumbnail": "",
-        "published": "Sun, 20 Dec 2026 21:48:42 +0000"
+        "published": "Mon, 21 Dec 2026 19:30:00 +0000"
     }
 ]
